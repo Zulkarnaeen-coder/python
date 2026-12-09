@@ -1,0 +1,28 @@
+file = open("shopping.txt","w")
+file.write("SHOPPING LIST----------\n")
+file.write("1.Milk\n")
+file.write("2.Bread\n")
+file.write("3.Eggs\n")
+file.close()
+
+file = open("shopping.txt", "r")
+cont = file.read()
+print("file reading.....")
+print(cont)
+file.close()
+
+file = open("shopping.txt", "r")
+lines = file.readlines()
+print(f"The number of lines in shopping.txt are {len(lines)}")
+file.close()
+
+file = open("shopping.txt", "a")
+file.write("4.Butter\n")
+file.write("5.Cheese\n")
+file.close()
+
+flile = open("shopping.txt","r")
+print("Reading the updated file----")
+cont_u = file.read()
+print(cont_u)
+file.close()    

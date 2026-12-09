@@ -1,0 +1,27 @@
+file = open("bucket.txt","w")
+file.write("1.Sky driving\n")
+file.write("2.Visiting greate wall of china\n")
+file.write("3.Going to trip\n")
+file.close()
+
+file = open("bucket.txt", "r")
+print("File reading....")
+cont = file.read()
+print(cont)
+file.close()
+
+file = open("bucket.txt", "r")
+lines= file.readlines()
+print(f"The number of lines in bucket.txt are {len(lines)}")
+file.close()
+
+file = open("bucket.txt", "a")
+file.write("4.Going to USA")
+file.write("5.buying a car")
+file.close()
+
+file = open("bucket.txt","r")
+print("Reading the updated file----")
+cont_u = file.read()
+print(cont_u)
+file.close()
