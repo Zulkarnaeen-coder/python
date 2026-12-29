@@ -10,3 +10,5 @@ with open("math.txt","r") as f:
     for i in f:
         word = i.split()
         print(len(word),"--->",i.strip())
+
+        
